@@ -1,3 +1,1 @@
-- 👋 Hi, I’m Sonam Phuntsho
-- 👀 I’m interested in web development and cybersecurity
-- 🌱 I’m currently learning react
+x
